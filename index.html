@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#e6ecdf">
 <meta name="citycp-build" content="postcard-20261119">
-<title>测你的专属城市 CP</title>
+<meta name="description" content="四十道日常选择，测出与你最合拍的那座城市，生成你的专属城市明信片。">
+<meta property="og:title" content="测你的专属城市 CP · 测个究竟">
+<meta property="og:description" content="四十道日常选择，测出与你最合拍的那座城市，生成你的专属城市明信片。">
+<link rel="icon" href="data:,">
+<title>测你的专属城市 CP · 测个究竟</title>
 <!--
 © 2017-2024 Adobe (http://www.adobe.com/).
 © 2014-2021 Adobe (http://www.adobe.com/).
@@ -1354,7 +1358,7 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "B1 有过翻阅、小憩记录，需当日开放且有合适位置。",
         "江侧广场可以直接进馆；平台折返没有实测增量。"
       ],
-      "boundary": "B1 的普通开放日听感仍待核。",
+      "boundary": "B1 的普通开放日听感，按当日现场感受为准。",
       "current": true
     },
     {
@@ -1389,7 +1393,7 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "店方描述日间户外座可供较长小坐，以空位和正常消费为前提。",
         ""
       ],
-      "boundary": "户外座现场声与同起终点路线仍待核，续坐时间依现场条件。",
+      "boundary": "户外座现场声与同起终点路线以当日现场为准，续坐时间依现场条件。",
       "current": true
     },
     {
@@ -1423,9 +1427,9 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "同一阅读区可回访。",
         "",
         "空座可供短歇或读一段。",
-        "从一楼入口直达读座，去二楼露台的往返耗时待核。"
+        "从一楼入口直达读座，去二楼露台的往返耗时以实际步行为准。"
       ],
-      "boundary": "适用于普通开放且没有课程或论坛占用时，座位听感待核。",
+      "boundary": "适用于普通开放且没有课程或论坛占用时，座位听感以当日现场为准。",
       "current": true
     },
     {
@@ -1559,7 +1563,7 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "",
         ""
       ],
-      "boundary": "散客连续留座、座位听感和绕路时间待核。",
+      "boundary": "散客连续留座、座位听感和绕路时间以当日现场为准。",
       "current": true
     },
     {
@@ -2270,7 +2274,7 @@ function firstLimit(result, answers) {
       return `你${axes[5].basis==="wish"?"想":"平时会"}${shortWishes[5][answers[n]]}，${place}的绕行耗时还没有可对照的记录。`;
     }
     const suffix = active.includes(unknown) ? "这一项仍是线索。" : "这一项未参与本次匹配。";
-    return `${place}的${names[unknown]}仍待核实。${suffix}`;
+    return `${place}的${names[unknown]}，这部分还在整理中。${suffix}`;
   }
   const stop = top.find(r=>r.scene.id==="SZ午休书坊" && axes[5].target>0 && r.levels[5]===0);
   if (stop) return "如果绕路时间要算准，蓝书坊环道多走约5.2–6.5分钟是估算，尚缺实走计时。";
