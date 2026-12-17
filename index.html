@@ -6,10 +6,10 @@
 <meta name="theme-color" content="#e6ecdf">
 <meta name="citycp-build" content="postcard-20261119">
 <meta name="description" content="四十道日常选择，测出与你最合拍的那座城市，生成你的专属城市明信片。">
-<meta property="og:title" content="测你的专属城市 CP · 测个究竟">
+<meta property="og:title" content="测你的专属城市 CP · 别处来信">
 <meta property="og:description" content="四十道日常选择，测出与你最合拍的那座城市，生成你的专属城市明信片。">
 <link rel="icon" href="data:,">
-<title>测你的专属城市 CP · 测个究竟</title>
+<title>测你的专属城市 CP · 别处来信</title>
 <!--
 © 2017-2024 Adobe (http://www.adobe.com/).
 © 2014-2021 Adobe (http://www.adobe.com/).
@@ -521,21 +521,8 @@ h1,h2,h3,p,figure{margin:0}
 .grid button{height:44px;padding:0;background:var(--white);border:1px solid var(--line);border-radius:1px}
 .grid button[data-status="已答"]{background:#d0e2cc}.grid button[data-status="已跳过"]{border-style:dashed;color:var(--muted)}
 .result.page{padding-top:30px}
-.ticket{background:var(--deep);color:#f2f5e9;padding:clamp(18px,5vw,34px);border-radius:12px;position:relative;overflow:hidden}
-.ticket .eyebrow{color:#c9ddcb}
-.ticket h1{font-size:clamp(32px,8vw,56px);margin:5px 0 19px}
-.ticket h2,.panel h2{font-size:14px;letter-spacing:.09em;margin-bottom:7px}
-.ticket p:last-child,.panel p,.panel li{line-height:1.72}
-.ticket{padding:0;--cg-paper:#f7f4e8;background:var(--cg-paper);border-radius:0}
-.ticket-head{padding:18px clamp(16px,4vw,28px) 12px}
-.ticket .ticket-head h1{margin:3px 0 0}
-.art-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(125px,100%),1fr));gap:2px;background:#19382f}
-.art-tile{position:relative;overflow:hidden;aspect-ratio:1.72;background:#aabda4}
-.art-tile img{display:block;position:absolute;width:200%;height:200%;max-width:none;top:calc(var(--row)*-100%);left:calc(var(--column)*-100%);object-fit:fill}
-.art-tile figcaption{position:absolute;bottom:8px;left:8px;background:#f7f9f2ed;color:#19382f;font-weight:650;font-size:12px;padding:5px 7px;border-radius:3px}
-.ticket-conclusion{padding:19px clamp(16px,4vw,28px) 23px;color:var(--ink)}
-.ticket-conclusion h2{color:#536252;font-size:12px}
-.ticket-conclusion p{font-family:var(--serif);font-weight:700;font-size:clamp(18px,4.5vw,25px);line-height:1.65}
+.panel h2{font-size:14px;letter-spacing:.09em;margin-bottom:7px}
+.panel p,.panel li{line-height:1.72}
 .panel{padding:19px 0;border-bottom:1px solid var(--line)}
 .panel h3{font-size:16px;margin:10px 0 4px}
 .panel ul{margin:5px 0;padding-left:1.2em}
@@ -551,41 +538,7 @@ dialog[open]{position:fixed;top:0;right:0;bottom:0;left:0;margin:auto;width:92%;
 
 .result.page{padding-top:16px}
 .first-summary{--cg-paper:var(--white);border:1px solid var(--line);overflow:hidden}
-.first-head{display:flex;align-items:stretch;border-bottom:1px solid var(--line);--cg-paper:#d9e5d5;color:var(--ink)}
-.first-heading{flex:1;min-width:0;align-self:center;padding:17px 18px}
-.first-head .eyebrow{color:#3f5a4d;font-size:12px;line-height:1.4}
-.first-head h1{font-size:clamp(26px,7.3vw,42px);line-height:1.25;margin:6px 0 0}
-.first-head h1.cg-foil-ink{width:fit-content;max-width:100%}
-.first-head .art-gallery{width:36%;max-width:215px;min-height:88px;display:flex;gap:2px}
-.first-head .paired-art{width:43%}
-.first-head .art-tile{display:flex;flex:1;flex-direction:column;aspect-ratio:auto;min-width:0;background:#143629}
-.first-head .art-window{position:relative;flex:1;overflow:hidden;background:#aabda4}
-.art-crop{display:block;position:absolute;left:50%;top:50%;height:100%;min-width:100%;aspect-ratio:1.5;transform:translate(-50%,-50%);overflow:hidden}
-.first-head .art-crop{width:100%;height:auto;min-height:100%}
-.first-head .art-tile figcaption{position:static;color:white;border-radius:0;background:none;line-height:1.35;padding:3px 4px;text-align:center;letter-spacing:0}
-.first-body{padding:14px clamp(12px,3.5vw,22px) 13px}
-.first-lead{font-family:var(--serif);font-weight:650;font-size:clamp(17px,3.9vw,21px);line-height:1.48}
-.first-body h2{font-size:13px;letter-spacing:.06em;line-height:1.5}
-.first-lead+h2{margin:13px 0 3px;color:var(--muted)}
-.first-evidence{list-style:none;padding:0;margin:0}
-.first-evidence>li{padding:7px 0 8px;border-top:1px solid #d6dfd1}
-.answer-trace summary{display:flex;align-items:baseline;gap:7px;cursor:pointer;list-style:none;line-height:1.5}
-.answer-trace summary::-webkit-details-marker{display:none}
-.answer-trace summary:focus-visible,.trace-jump:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
-.q-ref{flex:none;font:650 12px/1.65 var(--sans);color:#24523e;border:1px solid #a9bfaa;padding:0 4px}
-.quoted-answer{font-size:15px;font-weight:650}
-.quoted-answer::after{content:"";display:inline-block;margin:0 2px 3px 7px;width:5px;height:5px;border:solid #617767;border-width:0 1px 1px 0;transform:rotate(45deg)}
-details[open] .quoted-answer::after{transform:rotate(225deg);margin-bottom:0}
-.trace-context{margin:5px 0;padding:8px 10px;background:#eaf0e5;color:var(--muted);font-size:13px;line-height:1.5}
-.trace-context p{margin-top:3px}
 .trace-jump{padding:5px 0;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;font-weight:650}
-.evidence-note{margin-top:4px;color:#3e594b;font-size:14px;line-height:1.55}
-.evidence-note strong{color:#284b3c}
-.compact-context,.answer-trace[open]+.portrait-source{display:none}
-.first-limit{background:#f4ecdb;border:1px solid #bb886b;padding:8px 10px;margin-top:6px}
-.first-limit h2{color:#813e24;margin-bottom:2px}
-.first-limit p{font-size:14px;line-height:1.5}
-.has-result-share .ticket{margin-top:18px;border:1px solid var(--line)}
 .result-share-entry{display:flex;justify-content:flex-end;margin-top:12px}
 .result-share-entry button,.result-share-bar button{min-height:44px}
 .result-share-bar{
@@ -671,7 +624,6 @@ details[open] .quoted-answer::after{transform:rotate(225deg);margin-bottom:0}
 .decision-story{font-size:14px;line-height:1.5;margin:6px 0}
 .decision-proof{font-size:12px;color:#5a6b58;line-height:1.5}
 .decision-image{position:absolute;bottom:10px;right:10px;width:69px;aspect-ratio:1.5;background-image:var(--atlas);background-size:200% 200%}
-.decision-card .first-limit h2{font-size:13px;line-height:1.5;letter-spacing:.06em}
 @media(max-width:680px){
   .landing{padding:20px 18px 36px}
   .landing-hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "reel" "play";gap:17px}
@@ -695,22 +647,11 @@ details[open] .quoted-answer::after{transform:rotate(225deg);margin-bottom:0}
 @media(max-width:390px){
   .result.page{padding:10px 12px max(24px,env(safe-area-inset-bottom))}
   .result-share-bar{padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
-  .first-heading{padding:12px 13px}
-  .first-head .art-gallery{min-height:77px}
 }
 @media(max-width:350px) and (max-height:650px){
   .landing{padding-top:15px}
   .landing-hero{gap:15px}
   .result.page{padding-top:6px}
-  .first-head .art-gallery{min-height:64px}
-  .first-heading{padding:9px 11px}
-  .first-head h1{margin-top:3px}
-  .first-body{padding:10px 11px}
-  .first-lead+h2{margin:7px 0 2px}
-  .first-evidence>li{padding:4px 0 5px}
-  .portrait-source .question-context{display:none}
-  .portrait-source .compact-context{display:inline}
-  .first-limit{margin-top:4px;padding:6px 8px}
   .decision-card{padding:11px}
   .decision-card h1{margin:3px 0}
   .decision-options{margin:8px 0;gap:6px}
@@ -724,12 +665,11 @@ details[open] .quoted-answer::after{transform:rotate(225deg);margin-bottom:0}
 
 /* Printed image windows and the postcard back used in the reveal. */
 .slide-picture.cg-halftone::after,
-.art-crop.cg-halftone::after,
+.post-view.cg-halftone::after,
 .decision-image.cg-halftone::after{opacity:.17}
 .postal-mark .cg-seal::after,.rite-001 .cg-seal::after{content:none}
-.first-head .art-gallery{border-left:1px solid var(--line)}
 .result.page.has-result-share{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
-.quiz-meta,.q-ref,.grid button{font-variant-numeric:tabular-nums}
+.quiz-meta,.grid button{font-variant-numeric:tabular-nums}
 .how-to summary:focus-visible,.city-reel:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
 @media (min-width:390px) and (max-width:680px){
   .landing,.home-view .mast{padding-inline:24px}
@@ -807,10 +747,33 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
 @keyframes question-in{from{opacity:.75;transform:translateY(4px)}to{opacity:1;transform:none}}
 @keyframes result-settle{from{transform:translateY(8px)}to{transform:none}}
 @keyframes share-bar-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.quiz-meta span:last-child{white-space:nowrap}
+.chapter-note{font-size:clamp(12px,3.45vw,15px);line-height:1.6;color:#943b20;margin:12px 0}
+.first-summary[data-share-zone]{--cg-paper:#faf3e1;padding:12px;text-align:center;border-color:#a9a58b;outline:1px solid #b4a780;outline-offset:-6px;container-type:inline-size}
+.post-view{position:relative;overflow:hidden;aspect-ratio:3/2;max-height:40svh;margin:auto}
+.post-view img{position:absolute;width:200%;height:auto;left:calc(-100% * var(--column));top:calc(-100% * var(--row))}
+.page #result-title{font:700 min(10cqw,44px)/1.3 var(--serif);margin:22px auto 16px;white-space:nowrap}
+.paper-tags{display:flex;justify-content:center;gap:3%;font-size:min(4.4cqw,18px);color:#903d26;font-weight:600}
+.paper-tags span{padding:5px .72em;background:#eddfbf96;border-block:1px solid #b68261;border-inline:2px dotted #b68261;letter-spacing:.05em;transform:rotate(-2deg)}
+.paper-tags span:nth-child(2){transform:rotate(1deg)}
+.post-quote{font:700 min(5.4cqw,24px)/1.6 var(--serif);margin:22px 0;text-wrap:balance}
+.post-foot{display:flex;align-items:center;justify-content:space-between;margin:0 3%;padding:16px 0 8px;border-top:1px dashed #a79c79;font-size:min(4.5cqw,18px);text-align:left}
+.post-foot small{display:block;font-size:12px;margin-top:4px;color:var(--muted)}
+.post-stars{display:inline-flex;margin-left:.55em;gap:.16em;color:#ad4827;vertical-align:-.1em}
+.post-stars svg{width:1em;height:1em}
+.post-foot b{font:700 1em var(--serif);letter-spacing:.1em;border:3px double;padding:4px 6px;color:#9d4226;transform:rotate(-4deg)}
+.result .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair div+div{border-left:1px solid var(--line);padding-left:16px}
+.pair h2{color:#953d21}
+.pair strong{font:700 clamp(18px,5vw,23px) var(--serif)}
+.pair p{font-size:14px;margin-top:6px;color:var(--muted)}
+.result summary{cursor:pointer;font-weight:700}
+.result details[open] summary{margin-bottom:8px}
+.result .panel p+p{margin:8px 0 0}
 </style>
 </head>
 <body class="cg-paper">
-<header class="mast"><span class="brand"><i aria-hidden="true"></i> 测个究竟</span><span class="edition" id="edition">城市手记</span><button class="plain" id="top-action" hidden></button></header>
+<header class="mast"><span class="brand"><i aria-hidden="true"></i> 别处来信</span><span class="edition" id="edition">城市手记</span><button class="plain" id="top-action" hidden></button></header>
 <main id="app"><section class="landing">
   <div class="landing-hero">
     <div class="landing-copy">
@@ -1320,7 +1283,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "",
         ""
       ],
-      "boundary": "这条记录只支持到馆和轮换的安排。",
       "current": true
     },
     {
@@ -1358,7 +1320,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "B1 有过翻阅、小憩记录，需当日开放且有合适位置。",
         "江侧广场可以直接进馆；平台折返没有实测增量。"
       ],
-      "boundary": "B1 的普通开放日听感，按当日现场感受为准。",
       "current": true
     },
     {
@@ -1393,7 +1354,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "店方描述日间户外座可供较长小坐，以空位和正常消费为前提。",
         ""
       ],
-      "boundary": "户外座现场声与同起终点路线以当日现场为准，续坐时间依现场条件。",
       "current": true
     },
     {
@@ -1429,7 +1389,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "空座可供短歇或读一段。",
         "从一楼入口直达读座，去二楼露台的往返耗时以实际步行为准。"
       ],
-      "boundary": "适用于普通开放且没有课程或论坛占用时，座位听感以当日现场为准。",
       "current": true
     },
     {
@@ -1460,7 +1419,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "",
         ""
       ],
-      "boundary": "连续用座和读座环境声需按当日条件核对。",
       "current": true
     },
     {
@@ -1498,7 +1456,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "有座可歇脚，现场也记录过读者坐下做一件自己的事。",
         "走连接段可直接到书坊，不必走完整环道。"
       ],
-      "boundary": "430米环道按4–5公里/小时估算多走约5.2–6.5分钟，缺实走计时。实际听感与座位按当日情况。",
       "current": true
     },
     {
@@ -1534,7 +1491,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "蓝书坊有短歇或读一段的用途。",
         ""
       ],
-      "boundary": "声音与步行档依具体阅读点和时段，跨点位暂缺。",
       "current": true
     },
     {
@@ -1563,7 +1519,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "",
         ""
       ],
-      "boundary": "散客连续留座、座位听感和绕路时间以当日现场为准。",
       "current": true
     },
     {
@@ -1592,7 +1547,6 @@ body:has(.rite-001:not(.is-skipping)){overflow:hidden}
         "",
         ""
       ],
-      "boundary": "历史记录。",
       "current": false
     }
   ]
@@ -2143,21 +2097,21 @@ function resultContent(result) {
     conclusion = seeds.map((i,n)=>{
       const usual = DATA.preferences[i][LEVELS.indexOf(axes[i].usual)];
       return changed(i) && usual ? "平时你多半会"+usual+"，这次想"+wants(i)+"。" :
-        (axes[i].basis==="usual" ? "按你平时的做法，你倾向于" : n ? "你也希望" : "这次你想")+wants(i)+"。";
+        (axes[i].basis==="usual" ? "平时你喜欢" : n ? "你也希望" : "这次你想")+wants(i)+"。";
     }).join("");
   } else {
-    conclusion = "这份答卷暂时还没有形成可比较的生活偏好。";
+    conclusion = "这个下午先留白。想好去哪儿了，可以回到答卷再选一选。";
   }
   if (axes[5].basis==="wish" && !seeds.includes(5) &&
       (branch==="探索线索" && axes[5].target>=67 || top.length && axes[5].target===33 && top.every(r=>r.levels[5]===0))) {
     conclusion += "回程不赶时，你还想"+wants(5)+"。";
   }
-  for (const [i,axis] of axes.entries()) {
+  axes.forEach((axis,i)=>{
     if (axis.basis==="split") {
-      conclusion += DATA.names[i]+"要看场合。"+axis.items.map(item=>
-        "第 "+(item.number+1)+" 题你选了「"+DATA.questions[item.number].options[LEVELS.indexOf(item.value)]+"」").join("，")+"。";
+      const [a,b] = axis.items.map(item=>DATA.preferences[i][LEVELS.indexOf(item.value)]);
+      conclusion += "有时你想"+a+"，有时又想"+b+"。";
     }
-  }
+  });
   const suggestions = ["先给一个空闲下午留出你想做的事","找一处可以自由选择旁观或参与的公共空间",
     "找一个愿意回访的据点，再留一个下次可换的去处","在想坐的地方停一会儿，留意身边的背景声",
     "在有空座的地方试着按自己的节奏做完一件小事","找一段同时有直路和风景支路的回程"];
@@ -2171,10 +2125,7 @@ function resultContent(result) {
     const scene=top[0].scene,invitation=sceneInvitations[scene.id];
     if (invitation) conclusion+=` 你最后选了「${invitation[0]}」。这张明信片从${scene.city}寄来。`;
   }
-  return {city:result.persona && !result.persona.insufficient
-      ? result.persona.city+" · "+result.persona.archetype.title
-      : top.length ? top.map(r=>r.scene.city).join("、") : "暂未匹配城市",
-    conclusion, story, wants};
+  return {conclusion, story};
 }
 
 const chapters = ["随手做的选择","在熟悉的地方","按自己的节奏","你想要的普通日子"];
@@ -2291,6 +2242,11 @@ function show(screen, focus=true) {
   if (focus && heading) heading.focus({preventScroll:true});
 }
 
+const chapterNotes = {
+  10:"第一章走完了，你挑地方的习惯已经露了一点。",
+  20:"一半了。接下来看看你和陌生人相处的样子。",
+  30:"最后一章，你的城市 CP 快要浮出来了。"
+};
 function renderQuestion() {
   const index = state.index;
   const question = DATA.questions[index];
@@ -2300,12 +2256,13 @@ function renderQuestion() {
   const chapterMarks = chapters.map((_,i)=>`<span${i===chapter?' data-active-chapter':""}${chapterDone(i)?' class="is-done"':""}></span>`).join("");
   const ticks = state.answers.slice(chapter*10,chapter*10+10)
     .map((answer,i)=>`<i${answer!==null?' class="is-done"':""}${i===index%10?' data-current':""}></i>`).join("");
-  app.innerHTML = `<section class="page quiz-page"><div class="quiz-meta"><span>${chapters[chapter]}</span>
+  app.innerHTML = `<section class="page quiz-page"><div class="quiz-meta"><span>第 ${chapter+1} 章 · 共 4 章　${chapters[chapter]}</span>
     <span>第 ${pad(index+1)} / 40 题</span></div>
     <div class="cg-ticks" role="progressbar" aria-label="已完成题数" aria-valuemin="0" aria-valuemax="40" aria-valuenow="${count()}">
       <div class="tick-chapters" aria-hidden="true"><span class="chapter-meter">${chapterMarks}</span>
       <span class="tick-chapter">${ticks}</span></div></div>
     <div class="question-sheet"><p class="eyebrow">${index<30 ? "想想最近四周的实际做法" : "选你真正想要的普通日子"}</p>
+    ${chapterNotes[index] && !editing && chapterDone(chapter-1) ? `<p class="chapter-note">${chapterNotes[index]}</p>` : ""}
     <h1 tabindex="-1">${escapeHtml(question.title)}</h1><div class="option-list" aria-label="单选">
       ${[...optionOrder(index),4].map((choice,i)=>button(`${slipKey(i)}<span class="cg-slip__text">${escapeHtml(question.options[choice])}</span>`,"select","option cg-slip",`data-choice="${choice}" aria-pressed="${choice===state.answers[index]}"`)).join("")}
     </div></div><div class="actions">${button(editing?"返回答卷":"上一题",editing?"review":"back","secondary",index===0&&!editing?"disabled":"")}
@@ -2324,16 +2281,6 @@ function renderReview() {
     ${done<40?`<p class="small">还有 ${40-done} 题，回答或主动跳过后可揭晓。</p>`:""}</section>`;
 }
 
-const shortWishes = [
-  ["出门再决定", "只定一件想做的事", "给下午安排两站", "把半天分成几段"],
-  ["自在地各做各的", "偶尔和人搭句话", "和人一起做点事", "和新朋友聊得深入些"],
-  ["回到熟悉的据点", "以熟地方为主", "在熟处和新去处间轮换", "多试几个新去处"],
-  ["找个安静的座位", "坐在偶有动静的地方", "听到持续的背景声", "坐在人声热闹的地方"],
-  ["歇几分钟就走", "坐下来做完一件小事", "从容地做完一段自己的事", "自己决定什么时候离开"],
-  ["沿直路回去", "为风景多走约5分钟", "为风景多走约10–15分钟", "为风景多走约20–30分钟"]
-];
-// Prefer a seat, an activity or a route the player can picture. This order
-// affects the explanation only; match() supplies all cities and eligible hits.
 const evidenceOrder = [3,4,2,1,0,5];
 
 // Short, location-blind choices for the final reveal. Only already-qualified
@@ -2401,105 +2348,6 @@ function firstEvidence(result, answers) {
   return picks;
 }
 
-function firstLimit(result, answers) {
-  // 双城决策页藏地名：边界句不得带场景名/facts原文（会泄露所藏地名），
-  // 选定后结果页再显示完整边界。
-  if (result.needsChoice)
-    return "两处去处的现场条件（座位、听感与绕行耗时）以当日情况为准，选定后会附上具体依据。";
-  const {axes,active,wishes,eligible,top} = result;
-  if (!top.length) {
-    if (result.persona && !result.persona.insufficient)
-      return "城市和生活方式先定下来；具体去哪一处，这一卷还没有足够贴合的场景记录，就不拿不相干的场馆凑数。";
-    return `这一卷能定下来的方向还少（有效作答 ${result.persona ? result.persona.valid : 0} 题、能定方向 ${result.persona ? result.persona.scoredAxes : 0} 项）。把拿不准或两头都想选的题再想想，城市 CP 才能定下来。`;
-  }
-  const names = ["日程安排","现场互动","去处轮换","座位听感","连续停留条件","同起终点的绕行耗时"];
-  const order = axes[5].target>0 ? [5,3,4,2,1,0] : evidenceOrder;
-  // Unknowns among the player's active preferences matter most. For a
-  // formal tie, also disclose a relevant unknown outside the scored axes.
-  let unknown = order.find(i=>active.includes(i) && top.some(r=>!r.known.includes(i)));
-  if (unknown===undefined) unknown=order.find(i=>!active.includes(i) && top.some(r=>!r.scene.levels[i].length));
-  if (unknown!==undefined) {
-    const rows = top.filter(r=>!r.scene.levels[unknown].length);
-    const place = rows.length===top.length && rows.length>1 ? (rows.length===2?"两处":"这些去处") : rows[0].scene.name;
-    if (unknown===5 && axes[5].target>0) {
-      const n = answerExample(axes[5],5,axes[5].target,answers);
-      return `你${axes[5].basis==="wish"?"想":"平时会"}${shortWishes[5][answers[n]]}，${place}的绕行耗时还没有可对照的记录。`;
-    }
-    const suffix = active.includes(unknown) ? "这一项仍是线索。" : "这一项未参与本次匹配。";
-    return `${place}的${names[unknown]}，这部分还在整理中。${suffix}`;
-  }
-  const stop = top.find(r=>r.scene.id==="SZ午休书坊" && axes[5].target>0 && r.levels[5]===0);
-  if (stop) return "如果绕路时间要算准，蓝书坊环道多走约5.2–6.5分钟是估算，尚缺实走计时。";
-  for (const candidate of top) {
-    const axis = candidate.known.filter(i=>candidate.distances[i]>=33 && candidate.scene.facts[i])
-      .sort((a,b)=>candidate.distances[b]-candidate.distances[a])[0];
-    if (axis!==undefined) {
-      const n=answerExample(axes[axis],axis,axes[axis].target,answers);
-      return `若你特别看重「${DATA.questions[n].options[answers[n]]}」，还要确认现场的${names[axis]}。${candidate.scene.facts[axis]}`;
-    }
-  }
-  const row = top[0];
-  if (row.scene.id==="SZ午休书坊") return "蓝书坊的安静听感来自一次午休采访。换个时间去，座位周围可能听起来很不一样。";
-  return row.scene.boundary;
-}
-
-function firstScreen(result, answers, gallery) {
-  const {top,axes,branch} = result;
-  const evidence = firstEvidence(result, answers);
-  const exploring = branch==="探索线索";
-  const cities = top.map(r=>r.scene.city).join("、");
-  const phrase = item=>shortWishes[item.axis][answers[item.number]];
-  const portrait = !top.length && afternoonPortrait(axes);
-  const persona = result.persona && !result.persona.insufficient ? result.persona : null;
-  let title, lead;
-  if (persona && !result.chosen) {
-    title = persona.city+" · "+persona.archetype.title;
-    lead = persona.archetype.behavior + (top.length
-      ? `适合你的${persona.city}生活片段：${top[0].scene.name}。`
-      : persona.archetype.fragment);
-  } else if (!top.length) {
-    title = portrait ? portrait.name : evidence.length ? "你想保留的下午" : "偏好还没定下来";
-    const scored = evidence.filter(item=>result.active.includes(item.axis));
-    lead = scored.length ? "从你的选择看，你喜欢"+scored.map(phrase).join("，也愿意")+"。" :
-      evidence.length ? "可以看见几次具体选择，还看不出稳定的偏好。" :
-      "这次没有可用的偏好答案。你可以回到答卷，从最有感觉的一题开始。";
-  } else if (exploring) {
-    title = "你的城市线索";
-    lead = top.length===1 ? `想${phrase(evidence[0])}，可以先了解${top[0].scene.name}。这里对上了部分条件。` :
-      "两处场景各能对上你的一部分选择，目前还不足以定下一座城。";
-  } else {
-    title = cities;
-    const scene=top[0].scene;
-    const invitation=sceneInvitations[scene.id];
-    const place=invitation?invitation[2]:scene.name;
-    if (result.chosen && invitation) lead=`你选了「${invitation[0]}」。这一趟，从${place}开始。`;
-    else if (scene.id==="SZ午休书坊" && evidence.some(e=>e.axis===3 && answers[e.number]===0) && evidence.some(e=>e.axis===4 && answers[e.number]===1))
-      lead="你喜欢安静地做完一件小事。午休走进景蜜公园的蓝书坊，有空座就翻上几页书。";
-    else lead=`想${phrase(evidence[0])}，可以去${place}。`;
-  }
-  const evidenceItem = ({number,axis,row})=>{
-    const choice=answers[number], question=DATA.questions[number];
-    const source = number<30 ? "近四周的实际做法" : "对未来的期待";
-    const scene = row && top.length>1 ? `<strong>${escapeHtml(row.scene.city+" · "+row.scene.name)}</strong>　` : "";
-    const detail = row ? escapeHtml(row.scene.facts[axis]) :
-      `<span class="question-context">${escapeHtml(question.title)}</span><span class="compact-context">${source} · ${escapeHtml(DATA.names[axis])}</span>`;
-    return `<li data-question="${number}" data-axis="${axis}" data-scene="${row?escapeHtml(row.scene.id):""}">
-      <details class="answer-trace"><summary><span class="q-ref">Q${pad(number+1)} · ${letterOf(number,choice)}</span>
-        <span class="quoted-answer">${escapeHtml(question.options[choice])}</span></summary>
-        <div class="trace-context">${source} · ${escapeHtml(DATA.names[axis])}<p>${escapeHtml(question.title)}</p>
-        ${button("查看原题","jump","trace-jump",`data-index="${number}"`)}</div></details>
-      <p class="evidence-note${row?"":" portrait-source"}">${scene}${detail}</p></li>`;
-  };
-  return `<section class="first-summary cg-paper cg-sheet" aria-labelledby="result-title">
-    <div class="first-head cg-paper"><div class="first-heading"><p class="eyebrow">${escapeHtml(result.chosen?"专属城市 CP · 场景亲选":persona||branch==="正式城市 CP"?"你的专属城市 CP":branch)}</p>
-      <h1 id="result-title" tabindex="-1">${escapeHtml(title)}</h1></div>${gallery}</div>
-    <div class="first-body"><p class="first-lead">${escapeHtml(lead)}</p>
-    ${evidence.length?`<h2>${top.length?exploring?"哪些选择有了线索":"为什么合拍":persona?"朋友会这样认出你":"答卷里的线索"}</h2>
-    <ul class="first-evidence">${evidence.map(evidenceItem).join("")}</ul>`:""}
-    <aside class="first-limit"><h2>适用边界</h2><p>${escapeHtml(firstLimit(result,answers))}</p></aside>
-    </div></section>`;
-}
-
 function personalResult() {
   const result=match(state.answers);
   if (result.branch!=="双城并列" && result.branch!=="多城并列") return result;
@@ -2529,7 +2377,6 @@ function renderCityDecision(result) {
     <p class="eyebrow">${escapeHtml(result.branch)} · 由你来选</p><h1 tabindex="-1">这个下午，你选哪一幕？</h1>
     <p class="decision-intro">${result.top.length===2?"两座城":"这几座城"}都和你的答卷合拍。先藏起地名，选你最想去的一幕，翻开你的专属城市明信片。</p>
     <div class="decision-options">${options}</div>
-    <aside class="first-limit"><h2>适用边界</h2><p>${escapeHtml(firstLimit(result,state.answers))}</p></aside>
   </section><div class="actions">${button("回改答案","review")}${button("再测一次","restart","plain")}</div></article>`;
   app.querySelector(".decision-card").style.setProperty("--atlas",'url("'+byId("scene-art").dataset.src+'")');
 }
@@ -2549,95 +2396,76 @@ const sceneIdentity = {
   "SZ换阅读点": ["阅读点轮换型", "如果在景田一带找阅读点，你愿意这次去书坊、下次换间图书馆，每次出门留一点新鲜感。", "老据点你没放弃，只是备选名单上，总愿意多留一个没去过的地方。", "书要读，地方也要换着读。", "你会固定去一个地方，还是轮着换？", "SH讲堂", "一个轮换据点，一个随坐随走"],
   "CD茶社": ["茶社慢活型", "如果去人民公园喝杯茶，你愿意把节奏放慢：坐下、喝茶、看人来人往，下一回还可以回同一家。", "出门前还惦记着几件事，茶一上桌，你先把手机扣在了桌上。", "天大的事，喝完这杯茶再说。", "你能在一家茶社坐一下午吗？", "SH户外咖啡座", "两个人坐下之后，都不急着看时间"]
 };
+const postcardNotes = {
+  wander: {tags:["只约碰头点","见巷就拐","终点随缘"], stars:4},
+  deep: {tags:["老位置见","一坐到底","做完再走"], stars:2},
+  rotate: {tags:["老店必回","新店先存","出门报三家"], stars:5},
+  voices: {tags:["偏爱大厅","人声伴奏","闹中坐定"], stars:3},
+  quiet: {tags:["散场独处","消息晚回","静音回血"], stars:2},
+  social: {tags:["率先破冰","随手接话","顺嘴聊家常"], stars:4},
+  familiar: {tags:["熟路带队","认准老店","口味不赌"], stars:1},
+  dense: {tags:["半天三站","顺路都办","忙而不赶"], stars:4},
+  open: {tags:["下午留白","去处待选","慢慢决定"], stars:3,quote:"先空出一个下午，再想去哪儿。"}
+};
+function postcard(result) {
+  const arch = result.persona?.archetype;
+  const note = postcardNotes[arch?.id || "open"];
+  const title = arch ? result.persona.city+" · "+arch.title :
+    result.top.length ? "你的城市线索" : "下午画像探索者";
+  return {...note, title, quote:arch?.quote || note.quote, art:resultArtwork(result.top,result.persona)[0]};
+}
+const starPath = "M10 1 L12.8 6.8 19 7.7 14.5 12.1 15.6 18.4 10 15.4 4.4 18.4 5.5 12.1 1 7.7 7.2 6.8 Z";
+function firstScreen(result) {
+  const {title,tags,stars,quote,art} = postcard(result);
+  return `<section class="first-summary cg-paper cg-sheet" data-share-zone aria-labelledby="result-title">
+    <figure class="post-view cg-halftone" style="--column:${art.column};--row:${art.row}"><img src="${byId("scene-art").dataset.src}" alt="${art.caption}"></figure>
+    <h1 id="result-title" tabindex="-1">${title}</h1>
+    <div class="paper-tags">${tags.map(tag=>`<span>${tag}</span>`).join("")}</div>
+    <p class="post-quote">「${quote}」</p>
+    <footer class="post-foot"><div>尝鲜指数<span class="post-stars" role="img" aria-label="${stars} 星，满分 5 星">${Array.from({length:5},(_,i)=>`<svg aria-hidden="true" viewBox="0 0 20 20"><path d="${starPath}" fill="${i<stars?"currentColor":"none"}" stroke="currentColor"/></svg>`).join("")}</span><small>编辑部主观指数</small></div><b>别处来信</b></footer>
+  </section>`;
+}
 function identitySection(result) {
-  const top = result.top || [];
-  const persona = result.persona && !result.persona.insufficient ? result.persona : null;
-  if (!persona) {
-    // 人格层不足与场景层分开说：正式场景已匹配/探索线索已对上时，
-    // 不得再说「城市CP还没揭晓」；只有无场景时才用未揭晓文案。
-    if (top.length) {
-      const formal = result.branch === "正式城市 CP" || result.branch === "亲选专属 CP";
-      const places = top.map(r => r.scene.city + " · " + r.scene.name).join("、");
-      const first = sceneIdentity[top[0].scene.id];
-      const sceneRows = top.map(r => {
-        const id = sceneIdentity[r.scene.id];
-        return id ? `<p><b>${escapeHtml(r.scene.city)}生活片段 · ${escapeHtml(id[0])}</b>　${escapeHtml(id[1])}</p>` : "";
-      }).join("");
-      return `<section class="panel identity"><h2>你的城市身份</h2>
-        <p><b>${formal ? "城市 CP 已对上" : "去处线索已对上"}</b>　${escapeHtml(places)}${formal ? "已经和这一卷对上" : "对上了你的一部分选择"}；只是能定下来的人格方向还少（有效作答 ${result.persona ? result.persona.valid : 0} 题、能定方向 ${result.persona ? result.persona.scoredAxes : 0} 项），人格称号先不硬凑。把拿不准或两头都想选的题再想想，称号就能定下来。</p>
-        ${sceneRows}
-        ${first ? `<p><b>反差一下</b>　${escapeHtml(first[2])}</p>` : ""}
-        <p><b>转发金句</b>　${formal ? "我的城市CP对上了，人格称号先不硬凑。" : "去处线索先对上了，人格称号我先不硬凑。"}</p>
-        <p><b>聊聊</b>　${escapeHtml(first ? first[4] : "给你一个自由的下午，你会先去哪儿？")}</p>
-        <p class="boundary">答题进度只存在这台设备上，点「再测一次」即可清除。</p></section>`;
-    }
-    return `<section class="panel identity"><h2>你的城市身份</h2>
-      <p><b>下午画像探索者</b>　这一卷能定下来的方向还少，把拿不准或两头都想选的题再想想，你的城市 CP 就能定下来。</p>
-      <p><b>转发金句</b>　我的城市CP还没揭晓，但下午的偏好已经藏不住了。</p>
-      <p><b>聊聊</b>　给你一个自由的下午，你会先去哪儿？</p>
-      <p class="boundary">答题进度只存在这台设备上，点「再测一次」即可清除。</p></section>`;
-  }
-  const arch = persona.archetype;
-  const sceneRows = top.map(r => {
-    const id = sceneIdentity[r.scene.id];
-    return id ? `<p><b>${escapeHtml(r.scene.city)}生活片段 · ${escapeHtml(id[0])}</b>　${escapeHtml(id[1])}</p>` : "";
-  }).join("");
-  const first = top.length ? sceneIdentity[top[0].scene.id] : null;
-  const mateScene = first ? DATA.scenes.find(sc => sc.id === first[5]) : null;
-  const mateIdentity = mateScene ? sceneIdentity[mateScene.id] : null;
-  const sceneLayer = top.length
-    ? top.map(r => r.scene.city + " · " + r.scene.name).join("、")
-    : "这一卷还没有足够贴合的具体去处，先不硬凑";
-  return `<section class="panel identity"><h2>你的城市身份</h2>
-    <p><b>${escapeHtml(persona.city)} · ${escapeHtml(arch.title)}</b>　${escapeHtml(arch.behavior)}</p>
-    <p><b>两层怎么读</b>　城市人格层：六项偏好整体最接近${escapeHtml(persona.prototypeCity)}型的生活方式，配「${escapeHtml(arch.title)}」；具体场景层：${escapeHtml(sceneLayer)}。两层的城市可以不同——前者说的是生活方式，后者说的是这一卷对得上的具体去处。</p>
-    <p><b>朋友眼里</b>　${escapeHtml(arch.friend)}</p>
-    <p><b>反差一下</b>　${escapeHtml(first ? first[2] : arch.contrast)}</p>
-    <p><b>转发金句</b>　${escapeHtml(first ? first[3] : arch.quote)}</p>
-    <p><b>聊聊</b>　${escapeHtml(first ? first[4] : arch.talk)}</p>
-    <p><b>最合拍</b>　${escapeHtml(arch.mate)}——${escapeHtml(arch.mateWhy)}。</p>
-    <p><b>最不对付</b>　${escapeHtml(arch.rival)}——${escapeHtml(arch.rivalWhy)}。</p>
-    ${sceneRows}
-    ${mateScene && mateIdentity ? `<p><b>场景搭子</b>　${escapeHtml(mateScene.city)} · ${escapeHtml(mateIdentity[0])}——${escapeHtml(first[6])}。</p>` : ""}
-    <p class="boundary">答题进度只存在这台设备上，点「再测一次」即可清除。</p></section>`;
+  const arch = result.persona?.archetype;
+  const first = sceneIdentity[result.top[0]?.scene.id];
+  const mate = first && DATA.scenes.find(sc=>sc.id===first[5]);
+  return `${arch ? `<section class="panel pair">
+    <div><h2>最合拍</h2><strong>${arch.mate}</strong><p>${arch.mateWhy}。</p></div>
+    <div><h2>最不对付</h2><strong>${arch.rival}</strong><p>${arch.rivalWhy}。</p></div>
+  </section>
+  <section class="panel identity"><h2>朋友会这样认出你</h2>
+    <p>${arch.friend}</p><p>${arch.behavior}</p><p>${arch.contrast}</p>
+  </section>` : ""}
+  ${first ? `<section class="panel"><h2>你的城市身份</h2>
+    ${result.top.map(({scene})=>{
+      const id = sceneIdentity[scene.id];
+      return `<p><b>${scene.city} · ${id[0]}</b>　${id[1]}</p>`;
+    }).join("")}
+    <p>${first[2]}</p>
+    ${mate ? `<p><b>场景搭子</b>　${mate.city} · ${sceneIdentity[mate.id][0]}——${first[6]}。</p>` : ""}
+  </section>` : ""}
+  <p class="panel"><b>聊聊</b>　${first?.[4] || arch?.talk || "给你一个自由的下午，你会先去哪儿？"}</p>`;
 }
 
 function renderResult() {
   const result = personalResult();
   if (result.needsChoice) { renderCityDecision(result);return; }
-  const {top,axes,active,eligible,local,alternatives} = result;
-  const {conclusion,story,wants} = resultContent(result);
-  const reason = row => {
-    const hits = [...row.hits].sort((a,b)=>Number(axes[a].basis!=="wish")-Number(axes[b].basis!=="wish") ||
-      row.distances[a]-row.distances[b] || a-b);
-    const missing = active.filter(i=>!row.known.includes(i)).map(i=>DATA.names[i]);
-    const other = row.known.filter(i=>!row.hits.includes(i) && row.scene.facts[i]);
-    const details = hits.map(i=>{
-      const n=answerExample(axes[i],i,row.levels[i],state.answers);
-      const ref=button(`Q${pad(n+1)} · ${letterOf(n,state.answers[n])} 查看原题`,"jump","trace-jump",`data-index="${n}"`);
-      return `<li><strong>${DATA.names[i]}</strong>　${axes[i].basis==="wish"?"你希望":"按日常暂估，你倾向于"}${escapeHtml(wants(i))}。${escapeHtml(row.scene.facts[i])} ${ref}</li>`;
-    }).join("");
-    return `<h3>${row.scene.city}</h3><ul>${details}</ul>
-      ${other.map(i=>`<p class="boundary">你希望${escapeHtml(wants(i))}。已查到${escapeHtml(row.scene.facts[i])}</p>`).join("")}
-      ${missing.length?`<p class="boundary">仍缺对应资料 · ${missing.join("、")}</p>`:""}
-      <p class="boundary">${escapeHtml(row.scene.boundary)}</p>`;
-  };
-  const artSource = byId("scene-art").getAttribute("data-src");
-  const gallery = `<div class="art-gallery ${top.length>1?"paired-art":""}">${resultArtwork(top,result.persona).map(art=>`<figure class="art-tile" aria-label="${art.caption}" style="--column:${art.column};--row:${art.row}">
-      <span class="art-window"><span class="art-crop cg-halftone"><img src="${artSource}" alt=""></span></span><figcaption>${top.length>1?art.caption.split(" · ")[0]+"插画":art.caption}</figcaption></figure>`).join("")}</div>`;
-  app.innerHTML = `<article class="page result has-result-share">${firstScreen(result,state.answers,gallery)}
+  const {top,local,alternatives} = result;
+  const {conclusion,story} = resultContent(result);
+  const evidence = firstEvidence(result,state.answers).map(({number})=>{
+    const q = DATA.questions[number];
+    return `<p>${escapeHtml(q.title)}</p><p>「${escapeHtml(q.options[state.answers[number]])}」 ${button("回看选择","jump","trace-jump",`data-index="${number}"`)}</p>`;
+  }).join("");
+  const more = [...new Set([...local,...alternatives])].filter(r=>!top.some(t=>t.scene.city_id===r.scene.city_id));
+  app.innerHTML = `<article class="page result has-result-share">${firstScreen(result)}
     <div class="result-share-entry">${button("先存这张明信片","share-postcard")}</div>
     <div class="result-share-bar cg-paper" hidden>${button("保存明信片","share-postcard","primary")}</div>
-    <section class="ticket cg-paper cg-sheet"><div class="ticket-conclusion"><h2>你的下午画像</h2><p>${escapeHtml(conclusion)}</p></div></section>${identitySection(result)}
-    <section class="panel"><h2>${top.length?"适合你的城市生活片段":"你的城市生活片段"}</h2>${top.length?top.map(r=>`<h3>${r.scene.city} · ${r.scene.name}</h3><p>${escapeHtml(r.scene.story)}</p>`).join(""):`<p>${escapeHtml(story)}</p>`}</section>
-    <section class="panel"><h2>${!top.length?"为什么是这座城":result.branch==="探索线索"?"场景依据":"为什么合拍"}</h2>${top.length?top.map(reason).join(""):`<p>${result.persona && !result.persona.insufficient?
-      `按你六项偏好的整体样子，你的生活方式最接近${result.persona.city}这一型：${result.persona.archetype.behavior}具体场馆这一层，这一卷还没有足够贴合的记录，就先不硬凑。`:
-      `这一卷能定下来的方向还少。把拿不准或两头都想选的题再想想，城市 CP 才能定下来。`}</p>`}
-      ${local.filter(r=>!top.some(t=>t.scene.city_id===r.scene.city_id)).map(r=>`<p class="boundary">局部线索 · ${r.scene.city}。${r.hits.map(i=>r.scene.facts[i]).join("")}${r.scene.boundary}</p>`).join("")}
-      ${alternatives.map(r=>{
-        const i = r.scene.levels.findIndex((menu,j)=>menu.length && top[0].scene.levels[j].length && menu.join()!==top[0].scene.levels[j].join());
-        return i>=0 && r.scene.facts[i] ? `<p class="boundary">另一个合格去处 · ${r.scene.city}。${r.scene.facts[i]}</p>` : "";
-      }).join("")}</section>
+    ${identitySection(result)}
+    <details class="panel"><summary>你的下午画像</summary><p>${escapeHtml(conclusion)}</p></details>
+    <section class="panel"><h2>你的城市生活片段</h2>${top.length?top.map(r=>`<h3>${r.scene.city} · ${r.scene.name}</h3><p>${escapeHtml(r.scene.story)}</p>`).join(""):`<p>${escapeHtml(story)}</p>`}</section>
+    ${evidence ? `<details class="panel"><summary>你选过的片段</summary>${evidence}</details>` : ""}
+    ${more.length ? `<details class="panel"><summary>还可以去哪儿</summary>
+      ${more.map(r=>`<p><b>${r.scene.city} · ${r.scene.name}</b>　${escapeHtml(r.scene.story)}</p>`).join("")}</details>` : ""}
     <div class="actions result-share-actions">${button("回改答案","review")}${button("生成分享卡","share","primary")}</div>
     <div class="actions">${result.chosen?button("重新挑选并列场景","rechoose-city","plain"):""}${button("再测一次","restart","plain")}</div></article>`;
   updateResultShare();
@@ -2715,22 +2543,6 @@ function revealPostcard() {
   });
 }
 
-function wrap(ctx, text, width) {
-  const lines = [];
-  let line = "";
-  const tokens = text.match(/(?:[A-Za-z0-9]+(?:[.–-][A-Za-z0-9]+)*|[^\n])[，。！？、：」）》]*/gu) || [];
-  for (const token of tokens) {
-    if (line && ctx.measureText(line+token).width > width) {
-      lines.push(line.trimEnd());
-      line = token.trimStart();
-    } else if (line || token.trim()) {
-      line += token;
-    }
-  }
-  if (line) lines.push(line.trimEnd());
-  return lines;
-}
-
 function loadSceneArtwork() {
   const image = byId("scene-art");
   if (image.complete && image.naturalWidth) return Promise.resolve(true);
@@ -2755,30 +2567,6 @@ function loadSceneArtwork() {
 const postcardCanvas = CGJJPremium.canvas;
 const cardTooth = postcardCanvas.loadTooth().catch(()=>null);
 const cardTitleFont = '700 66px "CGJJ 001 Serif", serif';
-
-function drawPostmark(ctx) {
-  ctx.save();
-  ctx.translate(744,134);
-  ctx.rotate(-0.12);
-  ctx.strokeStyle="#a84927";
-  ctx.lineWidth=2;
-  for (const radius of [50,42]) {
-    ctx.beginPath();
-    ctx.arc(0,0,radius,0,Math.PI*2);
-    ctx.stroke();
-  }
-  ctx.fillStyle=ctx.strokeStyle;
-  ctx.textAlign="center";
-  ctx.font="bold 20px sans-serif";
-  ctx.fillText("城市日常",0,6);
-  for (const y of [-18,0,18]) {
-    ctx.beginPath();
-    ctx.moveTo(54,y);
-    ctx.bezierCurveTo(66,y-6,76,y+8,93,y);
-    ctx.stroke();
-  }
-  ctx.restore();
-}
 
 function drawPostcardStock(ctx, width, height, tooth) {
   const edge = 14, pitch = 18, radius = 5.5;
@@ -2818,88 +2606,68 @@ function drawPostcardStock(ctx, width, height, tooth) {
 async function shareCard() {
   const result = personalResult();
   if (result.needsChoice) return;
-  const content = resultContent(result);
-  const {conclusion,story} = content;
-  const city=content.city;
+  const {title,tags,quote,stars,art} = postcard(result);
   const canvas = document.createElement("canvas");
   const ctx = canvas.getContext("2d");
   canvas.width=900;
-  const art = resultArtwork(result.top,result.persona);
+  canvas.height=1240;
   const atlas = byId("scene-art");
   const [hasArtwork,tooth] = await Promise.all([
     loadSceneArtwork(),
     cardTooth,
-    document.fonts?.load(cardTitleFont,city).catch(()=>{})
+    document.fonts?.load(cardTitleFont,title+quote+tags.join("")).catch(()=>{})
   ]);
-  const left = 66, contentWidth = 768, gap = 22, photoTop = 245;
-  const photoHeight = hasArtwork ? (art.length === 1 ? 377 : 265) : 0;
-  const columns = Math.min(art.length, 2);
-  const tileWidth = (contentWidth-gap*(columns-1))/columns;
-  const captionFont = "31px sans-serif";
-  const conclusionFont = "37px serif";
-  ctx.font=captionFont;
-  const tiles = art.map((tile,i)=>{
-    const source = result.top[i] ? result.top[i].scene.story : story;
-    const match = source.match(/^[^。！？]+[。！？]?/u);
-    const sentence = match ? match[0] : source;
-    return Object.assign({},tile,{lines:wrap(ctx,sentence,tileWidth-24)});
-  });
-  const rows = [];
-  for (let i=0; i<tiles.length; i+=columns) {
-    rows.push(tiles.slice(i,i+columns));
+  drawPostcardStock(ctx,900,1240,tooth);
+  if (hasArtwork) {
+    const w=atlas.naturalWidth/2, h=atlas.naturalHeight/2;
+    ctx.drawImage(atlas,art.column*w,art.row*h,w,h,66,66,768,768*h/w);
   }
-  const rowHeight = row => photoHeight+84+Math.max(...row.map(tile=>tile.lines.length))*43;
-  const conclusionTop = photoTop+rows.reduce((height,row)=>height+rowHeight(row),0)+24;
-  ctx.font=conclusionFont;
-  const main = wrap(ctx,conclusion,contentWidth);
-  canvas.height=conclusionTop+66+main.length*53+50;
-  drawPostcardStock(ctx,canvas.width,canvas.height,tooth);
-  drawPostmark(ctx);
-  ctx.fillStyle="#2d554c";
-  ctx.font="24px sans-serif";
-  ctx.fillText("测你的专属城市 CP",left,80);
-  ctx.fillStyle="#a84927";
-  ctx.font="bold 25px sans-serif";
-  ctx.fillText(result.persona && !result.persona.insufficient ? "你的专属城市 CP" : result.branch,left,131);
+  ctx.textAlign="center";
   ctx.fillStyle="#16382e";
   ctx.font=cardTitleFont;
-  ctx.fillText(city,left,205,contentWidth-148);
-
-  let rowTop = photoTop;
-  for (const row of rows) {
-    row.forEach((tile,i)=>{
-      const x = left+i*(tileWidth+gap);
-      if (hasArtwork) {
-        const cellWidth = atlas.naturalWidth/2, cellHeight = atlas.naturalHeight/2;
-        const scale = Math.max(tileWidth/cellWidth,photoHeight/cellHeight);
-        const cropWidth = tileWidth/scale;
-        const cropHeight = photoHeight/scale;
-        ctx.drawImage(atlas,tile.column*cellWidth+(cellWidth-cropWidth)/2,
-          tile.row*cellHeight+(cellHeight-cropHeight)/2,cropWidth,cropHeight,x,rowTop,tileWidth,photoHeight);
-      }
-      ctx.fillStyle="#efe4ca";
-      ctx.fillRect(x,rowTop+photoHeight,tileWidth,rowHeight(row)-16-photoHeight);
-      ctx.fillStyle="#934833";
-      ctx.font="bold 24px sans-serif";
-      ctx.fillText(tile.caption,x+12,rowTop+photoHeight+34,tileWidth-24);
-      ctx.fillStyle="#263e33";
-      ctx.font=captionFont;
-      tile.lines.forEach((line,j)=>ctx.fillText(line,x+12,rowTop+photoHeight+76+j*43));
-    });
-    rowTop+=rowHeight(row);
-  }
+  ctx.fillText(title,450,695,762);
+  tags.forEach((tag,i)=>{
+    ctx.save();
+    ctx.translate(450+(i-1)*252,804);
+    ctx.rotate(i===1 ? .023 : -.035);
+    ctx.fillStyle="#efe1c4";
+    ctx.fillRect(-112,-35,224,70);
+    ctx.strokeStyle="#b68261";
+    ctx.lineWidth=2;
+    ctx.strokeRect(-112,-35,224,70);
+    ctx.setLineDash([3,5]);
+    for(const x of [-102,102]){
+      ctx.beginPath();ctx.moveTo(x,-35);ctx.lineTo(x,35);ctx.stroke();
+    }
+    ctx.fillStyle="#903d26";
+    ctx.font="bold 33px sans-serif";
+    ctx.fillText(tag,0,12,192);
+    ctx.restore();
+  });
+  ctx.font=cardTitleFont.replace("66px","44px");
+  ctx.fillText("「"+quote+"」",450,955,760);
   ctx.strokeStyle="#a89473";
-  ctx.setLineDash([5,6]);
-  ctx.beginPath();
-  ctx.moveTo(left,conclusionTop-11);
-  ctx.lineTo(left+contentWidth,conclusionTop-11);
-  ctx.stroke();
-  ctx.fillStyle="#934833";
-  ctx.font="bold 24px sans-serif";
-  ctx.fillText("你的专属结论",left,conclusionTop+27);
-  ctx.fillStyle="#16382e";
-  ctx.font=conclusionFont;
-  main.forEach((line,i)=>ctx.fillText(line,left,conclusionTop+79+i*53));
+  ctx.setLineDash([6,6]);
+  ctx.beginPath();ctx.moveTo(66,1025);ctx.lineTo(834,1025);ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.textAlign="left";
+  ctx.font="bold 36px sans-serif";
+  ctx.fillText("尝鲜指数",82,1110);
+  ctx.font="28px sans-serif";
+  ctx.fillStyle="#4b6256";
+  ctx.fillText("编辑部主观指数",82,1160);
+  ctx.strokeStyle=ctx.fillStyle="#a84927";
+  const star=new Path2D(starPath);
+  for(let i=0;i<5;i++){
+    ctx.save();ctx.translate(252+48*i,1076);ctx.scale(1.9,1.9);
+    if(i<stars) ctx.fill(star);
+    ctx.stroke(star);ctx.restore();
+  }
+  ctx.save();ctx.translate(714,1120);ctx.rotate(-.065);
+  ctx.lineWidth=2;
+  ctx.strokeRect(-108,-41,216,82);ctx.strokeRect(-102,-35,204,70);
+  ctx.font=cardTitleFont.replace("66px","43px");
+  ctx.textAlign="center";ctx.fillText("别处来信",0,15);ctx.restore();
   shareBlob = typeof canvas.toBlob === "function" ?
     await new Promise(resolve=>canvas.toBlob(resolve,"image/png")) : null;
   if (shareUrl && shareUrl.indexOf("blob:")===0) URL.revokeObjectURL(shareUrl);
@@ -2913,7 +2681,7 @@ async function shareCard() {
     "插画暂未加载，已生成文字版。图片恢复后可关闭并重新生成。";
 }
 
-const shareFile = ()=>new File([shareBlob],"我的城市CP.png",{type:"image/png"});
+const shareFile = ()=>new File([shareBlob],"别处来信·我的城市CP.png",{type:"image/png"});
 function restoreShareFocus() {
   app.removeAttribute("aria-hidden");
   if (shareTrigger) shareTrigger.focus();
@@ -2934,7 +2702,7 @@ byId("save-card").onclick=()=>{
   if (!previewUrl) return;
   const link=document.createElement("a");
   link.href=shareUrl || previewUrl;
-  link.download="我的城市CP.png";
+  link.download="别处来信·我的城市CP.png";
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
